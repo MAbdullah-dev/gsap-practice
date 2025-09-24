@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Indie+Flower&display=swap');
+@font-face {
+    font-family: head;
+    src: url(./Heading-Now-Variable.ttf);
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+
+}
+#page1{
+    height: 100vh;
+    width: 100%;
+    background: #000;
+    font-family: head;
+    overflow: hidden;
+}
+
+#page1 h1{
+    font-size: 78vh;
+    color: white;
+    white-space: nowrap;
+    font-stretch: 260%;
+    font-weight: 999;
+    text-transform: uppercase;
+}
+#page2 {
+    height: 100vh;
+    width: 100%;
+    background: #f00000;
+
+}
+#page3 {
+    height: 100vh;
+    width: 100%;
+    background: #d8c4c4;
+
+}
+#loader{
+    height: 100vh;
+    width: 100%;
+    background: #abadb9;
+    position: fixed;
+    z-index: 99;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#loader h1{
+    font-size: 100px;
+    font-family: "Indie Flower", cursive;
+    font-weight: 900;
+}
